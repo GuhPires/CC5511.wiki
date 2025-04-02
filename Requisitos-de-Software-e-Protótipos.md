@@ -30,11 +30,11 @@ Pensamos em duas técnicas de coleta de requisitos, Entrevistas com os stakehold
 ## Acompanhamento de Dieta e Metas
 * Nutricionistas devem poder criar planos alimentares personalizados para cada paciente.
 * Pacientes devem visualizar e marcar refeições conforme forem seguindo a dieta.
-* Gráficos de progresso devem mostrar evolução de peso, calorias consumidas, entre outros indicadores.
+* Gráficos de progresso devem mostrar evolução das dietas, calorias consumidas, entre outros indicadores.
 
 ## Relatórios e Feedbacks
 * Nutricionistas devem receber relatórios sobre a adesão do paciente ao plano alimentar.
-* O app deve permitir feedbacks rápidos (ex.: "Gostei da dieta", "Muito difícil de seguir", "Preciso de ajustes").
+* O app deve permitir feedbacks rápidos (ex.: "Trocar item", "Alérgico", "Preciso de ajustes").
 
 ## Sistema de Pagamentos
 * O app deve permitir pagamentos via cartão de crédito, boleto e Pix para assinaturas.
