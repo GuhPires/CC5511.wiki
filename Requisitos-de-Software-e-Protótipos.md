@@ -129,4 +129,4 @@ Pensamos em duas técnicas de coleta de requisitos, Entrevistas com os stakehold
 * Como nutricionista, quero acessar apenas as informações dos pacientes que aceitaram meu acompanhamento, para respeitar a privacidade deles.
 
 # Protótipo da Aplicação
-Para o melhor entendimento do fluxo e demonstrar visualmente as funcionalidades do software fizemos um protótipo que está disponível nesse link 
+Para o melhor entendimento do fluxo e demonstrar visualmente as funcionalidades do software fizemos um protótipo que está disponível [nesse link](https://www.figma.com/design/SJ7uclBsWQOf429xYYSBzW/NutriTracker?node-id=0-1&t=sn98FcRS9BhFs0qg-1) 
