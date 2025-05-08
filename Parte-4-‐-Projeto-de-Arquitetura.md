@@ -25,19 +25,10 @@ Adotamos a arquitetura de microserviços distribuídos, estruturando o sistema e
 |                      | Event Store / Broker (RabbitMQ, Kafka)           | Mensageria para comunicação entre serviços                         | Assíncrona                        |
 
 ### Relacionamentos
+<div align="center">
+<img src="https://github.com/GuhPires/CC5511/blob/main/Nutritracker%20-%20Diagrama%20de%20Relacionamento%20de%20Arquitetura.svg" alt="Diagrama de Relacionamento" />
+</div>
 
-```text
-[Frontend]
-   ↓
-[API Gateway]
-   ↓
-+--------------------------+
-| Microserviços (REST/gRPC)|
-+--------------------------+
-   ↔ Banco Local
-   ↔ Mensageria
-   ↔ Notificações / Terceiros
-```
 ## Requisitos Não Funcionais
 
 | **Requisito**                   | **Como é atendido**                                                                 |
