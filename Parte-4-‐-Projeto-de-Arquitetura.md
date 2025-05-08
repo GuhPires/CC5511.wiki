@@ -24,7 +24,7 @@ Adotamos a arquitetura de microserviços distribuídos, estruturando o sistema e
 | **Persistência**     | Banco de Dados por serviço (PostgreSQL/MongoDB)  | Cada serviço gerencia seu próprio banco                            | Comunicação interna isolada       |
 |                      | Event Store / Broker (RabbitMQ, Kafka)           | Mensageria para comunicação entre serviços                         | Assíncrona                        |
 
-### Relacionamentos (Fluxo de Dados Simplificado)
+### Relacionamentos
 
 ```text
 [Frontend]
